@@ -67,7 +67,7 @@ Present the proposed breakdown as a numbered list. For each slice, show:
 - **User stories covered**: which user stories from the PRD this addresses
 - **Priority**: proposed priority level
 - **Labels**: proposed labels
-- **Estimate**: proposed estimate (if applicable)
+- **Estimate**: proposed estimate (a number from 0 to 5)
 
 Ask the user:
 
@@ -78,6 +78,7 @@ Ask the user:
 - Are there any slices missing?
 - Should any issues be assigned to specific people?
 - Do the priorities and labels look right?
+- Are the estimates reasonable?
 
 Iterate until the user approves the breakdown.
 
@@ -124,6 +125,8 @@ Reference by number from the parent PRD:
 </issue-template>
 
 > **Note:** Do NOT include a \"Blocked by\" section in the description. Blocking relations are encoded structurally via the \`blockedBy\` parameter in \`mcp_linear-mcp_create_issue\`, which Linear displays natively in the UI.
+
+> **Note:** Set the status of all created issues to the "Backlog" state to avoid prematurely moving work into an active cycle. Linear does have the \`estimate\` field please attach the estimate there instead of including it in the description.
 
 ### 7. Post-creation wiring
 
